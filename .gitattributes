@@ -1,0 +1,8 @@
+# Keep checksum file LF so `sha256sum -c` works on every OS
+SHA256SUMS.txt text eol=lf
+# Windows batch files need CRLF
+*.cmd text eol=crlf
+# Never alter bundled binaries
+*.exe binary
+*.dll binary
+*.sys binary
