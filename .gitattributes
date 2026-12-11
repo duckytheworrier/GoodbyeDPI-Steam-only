@@ -6,3 +6,5 @@ SHA256SUMS.txt text eol=lf
 *.exe binary
 *.dll binary
 *.sys binary
+# Keep upstream license texts byte-for-byte
+licenses/* -text
