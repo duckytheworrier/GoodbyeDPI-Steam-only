@@ -8,3 +8,6 @@ steamgames.com
 steam-chat.com
 steamcdn-a.akamaihd.net
 valvesoftware.com
+linkedin.com
+licdn.com
+medium.com

@@ -6,7 +6,7 @@ IF DEFINED PROCESSOR_ARCHITEW6432 (set _arch=x86_64)
 
 sc stop "GoodbyeDPI"
 sc delete "GoodbyeDPI"
-sc create "GoodbyeDPI" binPath= "\"%CD%\%_arch%\goodbyedpi.exe\" -9 --blacklist \"%CD%\steam-blacklist.txt\" --dns-addr 1.1.1.1 --dns-port 53 --dnsv6-addr 2606:4700:4700::1111 --dnsv6-port 53" start= "auto"
-sc description "GoodbyeDPI" "DPI circumvention for Steam only (blacklist mode)"
+sc create "GoodbyeDPI" binPath= "\"%CD%\%_arch%\goodbyedpi.exe\" -9 --blacklist \"%CD%\blacklist.txt\" --dns-addr 1.1.1.1 --dns-port 53 --dnsv6-addr 2606:4700:4700::1111 --dnsv6-port 53" start= "auto"
+sc description "GoodbyeDPI" "GoodbyeDPI preset: DPI circumvention for blacklisted sites only"
 sc start "GoodbyeDPI"
 pause
